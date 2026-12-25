@@ -1,0 +1,13 @@
+retail_journey:
+  target: private_authorized
+  outputs:
+    private_authorized:
+      type: bigquery
+      method: oauth
+      project: "{{ env_var('GOOGLE_CLOUD_PROJECT') }}"
+      dataset: "{{ env_var('DBT_DATASET', 'dunnhumby_analytics') }}"
+      location: US
+      threads: 1
+      priority: interactive
+      maximum_bytes_billed: 10485760
+      job_retries: 0

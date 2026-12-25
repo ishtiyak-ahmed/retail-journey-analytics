@@ -1,0 +1,16 @@
+name: retail_journey
+version: '1.0.0'
+config-version: 2
+profile: retail_journey
+model-paths: [models]
+test-paths: [tests]
+macro-paths: [macros]
+clean-targets: [target, dbt_packages]
+query-comment:
+  comment: '{"app":"dbt","purpose":"retail_phase_c"}'
+  job-label: true
+models:
+  retail_journey:
+    +materialized: view
+    +labels:
+      purpose: retail_phase_c

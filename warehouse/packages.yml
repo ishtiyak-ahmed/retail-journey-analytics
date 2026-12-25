@@ -1,0 +1,2 @@
+# No external dbt packages; grain/count test macros are versioned in macros/.
+packages: []

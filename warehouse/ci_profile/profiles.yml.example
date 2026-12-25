@@ -1,0 +1,11 @@
+retail_journey:
+  target: parse_only
+  outputs:
+    parse_only:
+      type: bigquery
+      method: oauth
+      project: ci-no-cloud
+      dataset: offline_parse_only
+      location: US
+      threads: 1
+      maximum_bytes_billed: 10485760

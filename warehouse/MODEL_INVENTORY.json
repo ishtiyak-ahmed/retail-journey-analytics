@@ -1,0 +1,117 @@
+{
+  "scope": "Exact implemented model SQL only; empirical assertions deliberately excluded",
+  "models": [
+    {
+      "path": "intermediate/int_category_purchase_days.sql",
+      "sha256": "c6ccc915c182f617b0f232252bbcec0520b378603d4a36fb13c0b604641b9588"
+    },
+    {
+      "path": "intermediate/int_coupon_eligibility_bridge.sql",
+      "sha256": "f649384d35647113d9496e22f64938e99c9f127fb39e6eae23a8e2cd8c5a7484"
+    },
+    {
+      "path": "intermediate/int_coupon_redemption_candidates.sql",
+      "sha256": "b9964d3ecedf67e2967dd44dbe7613653af5887ff1e0cdcca466c4b76b134929"
+    },
+    {
+      "path": "intermediate/int_household_active_days.sql",
+      "sha256": "d74ab3a95adb7c1b0978082d5b8a6392431ca961542efd67d041819b75ee1031"
+    },
+    {
+      "path": "intermediate/int_household_history.sql",
+      "sha256": "2ce9c3668c5571f41fb1ad20dfadc4a718f54d07fae322848328a669b36bc77e"
+    },
+    {
+      "path": "intermediate/int_household_product_days.sql",
+      "sha256": "3429dad6866345e0c62fda31060f787cc8b548a18bdbd78fba9af41f91452f86"
+    },
+    {
+      "path": "intermediate/int_promotion_states_resolved.sql",
+      "sha256": "34066b386ade6a3e616205dd2f56a7b37a9c972c20ea072a4c3913eb2f4f60b5"
+    },
+    {
+      "path": "marts/dim_category.sql",
+      "sha256": "67afb16202acd9d50ae1233e73c97c05426a96b920817764d4cc1c51e51ec502"
+    },
+    {
+      "path": "marts/dim_household.sql",
+      "sha256": "a645988eeda5c31ede072d9803e7ebb3965d71566896845d20d494e1329ff7db"
+    },
+    {
+      "path": "marts/dim_product.sql",
+      "sha256": "c638d4764f581727bf35b344c04c6cbff74dbb6d198f9a5ef121fb245a646e6f"
+    },
+    {
+      "path": "marts/dim_store.sql",
+      "sha256": "cf0d103ce119bbc49c418670b7c96b2cc129ebd89d223eab9f36f3f806a7dd5c"
+    },
+    {
+      "path": "marts/dim_study_period.sql",
+      "sha256": "e16cf0385dcb932b9bf8d2c1f893337d3b10cbedeb098988c70d5e76d96c39db"
+    },
+    {
+      "path": "marts/fct_basket.sql",
+      "sha256": "55dc5f02dc103387843042a7b47919e17e9f2b752e6533736cac0f60bc065e51"
+    },
+    {
+      "path": "marts/fct_category_entry_followup.sql",
+      "sha256": "0e6de71c2c1c509b8bcd5d45fdecdef65aa688116258a0f8951e31cd123c7a02"
+    },
+    {
+      "path": "marts/fct_coupon_redemption_event.sql",
+      "sha256": "fa7c245f89745f1eb05d4d7e45766e36cdfad3b70a84570e96466252e199968b"
+    },
+    {
+      "path": "marts/fct_purchase_line.sql",
+      "sha256": "7b2f985dde10cab9befede2d436c4e39b4e318ea509d62969a77e5ba19a37b9d"
+    },
+    {
+      "path": "marts/mart_category_repeat_rates.sql",
+      "sha256": "6ad8cf9745028296bc5b5cc3a3ff2f056d09ac3a0ddecec28f75cc23ca04e26c"
+    },
+    {
+      "path": "marts/mart_comparison_inputs.sql",
+      "sha256": "fdca43f47f6c890dd20109dbb71d158a2ddc1f1d818bd5f3ca06f4097ba6906b"
+    },
+    {
+      "path": "marts/mart_data_quality.sql",
+      "sha256": "8cd8ba101ac353bca05aba0283ed69bb8fe056b5965865e65d32b0c3dab402be"
+    },
+    {
+      "path": "staging/stg_campaign_households.sql",
+      "sha256": "29ed44b5dcb9ce899ade90eee2b44764841de3333eac5055f3576e61d9bed438"
+    },
+    {
+      "path": "staging/stg_campaigns.sql",
+      "sha256": "da5021c78b622a9c995c5b28e3c679b48b5ebc19afa628732c7508ed21045cbe"
+    },
+    {
+      "path": "staging/stg_category_mapping.sql",
+      "sha256": "6fb047785dbe954e945b15c0678e0a8f11d727aad8bc5dd00b25d22f53d37f3a"
+    },
+    {
+      "path": "staging/stg_coupon_eligibility.sql",
+      "sha256": "302d9abbad4e94821ff2aaf8731be9b6c04e13d0b30a79b5207e5eed27951f6a"
+    },
+    {
+      "path": "staging/stg_coupon_redemptions.sql",
+      "sha256": "5dc09b2faee1aef605e12dcf7572f0c8d4d54550853aaea2250a052fabe78e0b"
+    },
+    {
+      "path": "staging/stg_household_demographics.sql",
+      "sha256": "0d49b38fcaf12f47dac8ea73c7c5e3c21378b423eea7829d9a354554a55c0f30"
+    },
+    {
+      "path": "staging/stg_products.sql",
+      "sha256": "110dea2bc1223fdeab22c89c277199359919b0c460a3a9c493bf09c1f903d7e4"
+    },
+    {
+      "path": "staging/stg_promotion_states.sql",
+      "sha256": "26f4d89c3382c04a4eb2ef328e0aab284796b4525508830547c13911f1e88075"
+    },
+    {
+      "path": "staging/stg_transactions.sql",
+      "sha256": "a5825db834b571d69cdea626e65e467334032fb8860581800e22eed4bb488916"
+    }
+  ]
+}
