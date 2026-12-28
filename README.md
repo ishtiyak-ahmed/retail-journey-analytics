@@ -2,7 +2,7 @@
 
 How do recorded discounts at first-observed category purchase relate to subsequent repeat purchasing? Answering that question requires separating category mix, prior shopping activity and join duplication from the purchasing association itself.
 
-This private repository contains selected implemented components of a retail analytics project: lossless ingestion, SQL/dbt transformations and statistical helpers with synthetic validation. The broader project used a private BigQuery warehouse and a Windows-validated Power BI report. Data, empirical results and report assets are excluded here.
+This currently private repository contains selected implemented components of a retail analytics project, plus a locally verified static methodology website export under `site/`. The code covers lossless ingestion, SQL/dbt transformations and statistical helpers with synthetic validation. The broader project used a private BigQuery warehouse and a Windows-validated Power BI report. Data, empirical results and report assets are excluded here.
 
 The analysis is observational. First observed does not mean first ever, and recorded discount status does not establish a causal promotional effect. Shared denominators, appropriate observation windows and explicit uncertainty are essential to interpreting the comparison.
 
@@ -24,7 +24,7 @@ python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
 ```
 
-The requirements installation and full synthetic suite were previously verified in a fresh Python 3.11.9 environment on macOS ARM64. The release-preparation pass reruns the suite from this clean repository using that existing verified environment; it does not claim another fresh installation. Other platforms need separate verification. `requirements-verified.lock.txt` records the complete dependency set from the verified installation; `requirements.txt` was the file actually installed.
+The requirements installation and full synthetic suite were previously verified in a fresh Python 3.11.9 environment on macOS ARM64. Earlier repository preparation reran the suite using the verified environment; the current static website preparation does not rerun those historical tests. Other platforms need separate verification. `requirements-verified.lock.txt` records the complete dependency set from the verified installation; `requirements.txt` was the file actually installed.
 
 The tests require no licensed records, cloud credentials or network data access. Importing statistical helpers may create empty ignored local output directories. The suite validates selected code and synthetic behavior; it does not reproduce empirical findings or certify execution in BigQuery. No remote CI workflow is included or claimed.
 
@@ -32,7 +32,9 @@ The tests require no licensed records, cloud credentials or network data access.
 
 This is a selected code repository, not a full private-data, cloud or report reproduction bundle. Private-data orchestration, empirical source/model contract YAML, warehouse assertions against actual records, dataset files, record-level derivatives, numerical findings, screenshots and report files are excluded. The warehouse files document implemented transformations; deploying them requires independently authorized inputs and the omitted private configuration and contracts. The analysis modules include selected function extracts and do not constitute the complete analysis pipeline.
 
-The repository has no production deployment or report website. Public release remains a separate decision.
+The `site/` directory is a controlled static methodology export, not the private authoring builder. Serve it locally with `python3 -m http.server 8770 --bind 127.0.0.1 --directory site`. It does not reproduce the complete private website-authoring, real-data analytical or report environment. No production deployment is claimed. See [PUBLIC_SITE.md](PUBLIC_SITE.md).
+
+A production website URL has not been assigned. The explicit example in [release-config.example.json](release-config.example.json) leaves it null; no placeholder domain or broken website link is used. Repository access is currently private. Publication and a future website link require separate authorization.
 
 ## Data attribution and rights
 

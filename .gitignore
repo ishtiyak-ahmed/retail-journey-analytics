@@ -16,3 +16,13 @@ data/
 .venv/
 .venv*/
 .DS_Store
+
+# Keep private authoring/review inputs and local deployment state out of this tree.
+review_inputs/
+evidence/
+website-*/
+release-preparation/
+.vercel/
+site/.vercel/
+release-config.local.json
+*.zip
