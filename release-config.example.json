@@ -3,6 +3,6 @@
   "portfolio_url": null,
   "site_edition": "methodology",
   "repository_url": "https://github.com/ishtiyak-ahmed/retail-journey-analytics",
-  "repository_access": "private",
-  "note": "Verified production methodology destination. Source repository remains private; quantitative publication is not authorized."
+  "repository_access": "public",
+  "note": "Verified production methodology destination and public selected-code repository. Quantitative publication is not authorized."
 }

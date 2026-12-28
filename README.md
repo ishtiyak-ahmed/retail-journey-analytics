@@ -2,7 +2,7 @@
 
 How do recorded discounts at first-observed category purchase relate to subsequent repeat purchasing? Answering that question requires separating category mix, prior shopping activity and join duplication from the purchasing association itself.
 
-This currently private repository contains selected implemented components of a retail analytics project, plus the deployed methodology website under `site/`. The code covers lossless ingestion, SQL/dbt transformations and statistical helpers with synthetic validation. The broader project used a private BigQuery warehouse and a Windows-validated Power BI report. Data, empirical results and report assets are excluded here.
+This repository contains selected implemented components of a retail analytics project, plus the deployed methodology website under `site/`. The code covers lossless ingestion, SQL/dbt transformations and statistical helpers with synthetic validation. The broader project used a private BigQuery warehouse and a Windows-validated Power BI report. Data, empirical results and report assets are excluded here.
 
 The analysis is observational. First observed does not mean first ever, and recorded discount status does not establish a causal promotional effect. Shared denominators, appropriate observation windows and explicit uncertainty are essential to interpreting the comparison.
 
@@ -34,7 +34,7 @@ This is a selected code repository, not a full private-data, cloud or report rep
 
 The `site/` directory is a controlled static methodology export, not the private authoring builder. Serve it locally with `python3 -m http.server 8770 --bind 127.0.0.1 --directory site`. It does not reproduce the complete private website-authoring, real-data analytical or report environment. The methodology edition is deployed on Vercel Hobby. See [PUBLIC_SITE.md](PUBLIC_SITE.md).
 
-**Website:** [Retail Purchasing & Promotion Analytics](https://retail-journey-analytics.vercel.app/). [Technical Notes](https://retail-journey-analytics.vercel.app/technical-notes.html) documents the implementation and methods. The website is publicly accessible; this source repository remains private. The site labels source-code links as private. Quantitative findings, report captures and restricted review materials are not deployed. The confirmed destination is recorded in [release-config.example.json](release-config.example.json).
+**Website:** [Retail Purchasing & Promotion Analytics](https://retail-journey-analytics.vercel.app/). [Technical Notes](https://retail-journey-analytics.vercel.app/technical-notes.html) documents the implementation and methods. The website is publicly accessible; the selected source code is public in this repository. Quantitative findings, report captures and restricted review materials are not deployed. The confirmed destination is recorded in [release-config.example.json](release-config.example.json).
 
 ## Data attribution and rights
 
